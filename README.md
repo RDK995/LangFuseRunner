@@ -127,6 +127,18 @@ Run Langfuse on your own infrastructure:
   docker compose up
   ```
 
+- Local Kubernetes (kind): Run Langfuse on a local Kubernetes cluster using kind and Helm.
+
+  ```bash
+  # Prereqs: docker, kind, kubectl, helm, openssl, sed, rg (ripgrep)
+  ./infra/langfuse-local/run-kind.sh
+  ```
+
+  ```bash
+  # Regenerate local values if needed
+  FORCE_REGENERATE=true ./infra/langfuse-local/install-kind.sh
+  ```
+
 - [VM](https://langfuse.com/self-hosting/docker-compose): Run Langfuse on a single Virtual Machine using Docker Compose.
 - [Kubernetes (Helm)](https://langfuse.com/self-hosting/kubernetes-helm): Run Langfuse on a Kubernetes cluster using Helm. This is the preferred production deployment.
 - Terraform Templates: [AWS](https://langfuse.com/self-hosting/aws), [Azure](https://langfuse.com/self-hosting/azure), [GCP](https://langfuse.com/self-hosting/gcp)

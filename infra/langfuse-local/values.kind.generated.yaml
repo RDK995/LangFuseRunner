@@ -1,0 +1,35 @@
+langfuse:
+  salt:
+    value: "76c2e56f2ca38b430dd4cf3a1372e845"
+  encryptionKey:
+    value: "7988eb5e25f63d3790a98b090963cbcb58e08e22243207e8cf4202bcb7830a2f"
+  nextauth:
+    secret:
+      value: "0db3c896f788358db1f6a99fcbf656cd4e6d6b36a52d1fe86523a4805b046f55"
+    url: "http://localhost:3000"
+  ingress:
+    enabled: false
+
+postgresql:
+  auth:
+    username: "langfuse"
+    password: "20f271a5378d1051e647fb576395f6f7"
+    database: "langfuse"
+
+clickhouse:
+  clusterEnabled: false
+  replicaCount: 1
+  resourcesPreset: "small"
+  zookeeper:
+    replicaCount: 1
+  auth:
+    password: "8a8ad5850954404e51964fe0b3dd2295"
+
+redis:
+  auth:
+    password: "009d787d96b243edc4ef0029fb380d10"
+
+s3:
+  auth:
+    rootUser: "minio"
+    rootPassword: "9c97f57ab4d1b8c852883659c587d91e"

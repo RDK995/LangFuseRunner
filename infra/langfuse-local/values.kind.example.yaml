@@ -1,0 +1,35 @@
+langfuse:
+  salt:
+    value: "__SALT__"
+  encryptionKey:
+    value: "__ENCRYPTION_KEY__"
+  nextauth:
+    secret:
+      value: "__NEXTAUTH_SECRET__"
+    url: "http://localhost:3000"
+  ingress:
+    enabled: false
+
+postgresql:
+  auth:
+    username: "langfuse"
+    password: "__POSTGRES_PASSWORD__"
+    database: "langfuse"
+
+clickhouse:
+  clusterEnabled: false
+  replicaCount: 1
+  resourcesPreset: "small"
+  zookeeper:
+    replicaCount: 1
+  auth:
+    password: "__CLICKHOUSE_PASSWORD__"
+
+redis:
+  auth:
+    password: "__REDIS_PASSWORD__"
+
+s3:
+  auth:
+    rootUser: "minio"
+    rootPassword: "__S3_ROOT_PASSWORD__"
